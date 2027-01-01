@@ -5,7 +5,7 @@ pipeline {
         SERVER_IP      = '172.31.14.166' //target-server-private-ip   
         SSH_CREDENTIAL = 'samrut'
         REPO_URL       = 'https://github.com/shantilal7/practice-jenk.git'
-        BRANCH         = 'master'
+        BRANCH         = 'main'
         REMOTE_USER    = 'ubuntu'
         REMOTE_PATH    = '/home/ubuntu/nodejs-app'
     }
